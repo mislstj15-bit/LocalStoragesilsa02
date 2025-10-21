@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Gestión de Estudios</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>🎓 Sistema de Gestión de Estudios</h1>
+  </header>
+
+  <main class="container">
+
+    <!-- 🔹 Sección de registro -->
+    <section class="panel">
+      <h2>Gestión de Registros</h2>
+
+      <div class="grupo-botones">
+        <button id="btn-estudiante">Registrar Estudiante</button>
+        <div id="form-estudiante" class="zona-formulario"></div>
+
+        <button id="btn-asignatura">Registrar Asignatura</button>
+        <div id="form-asignatura" class="zona-formulario"></div>
+
+        <button id="btn-notas">Registrar Notas</button>
+        <div id="form-notas" class="zona-formulario"></div>
+      </div>
+    </section>
+
+    <!-- 🔹 Sección de visualización -->
+    <section class="panel">
+      <h2>Visualizar Datos</h2>
+
+      <div class="grupo-botones">
+        <button id="btn-ver-estudiantes">Ver Estudiantes</button>
+        <div id="tabla-estudiantes" class="zona-tabla"></div>
+
+        <button id="btn-ver-asignaturas">Ver Asignaturas</button>
+        <div id="tabla-asignaturas" class="zona-tabla"></div>
+
+        <button id="btn-ver-notas">Ver Notas</button>
+        <div id="tabla-notas" class="zona-tabla"></div>
+      </div>
+    </section>
+
+    <div id="mensaje"></div>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Sistema Escolar | Desarrollado por Ti 💻</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
